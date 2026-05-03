@@ -3,16 +3,6 @@
 > **A custom Ubuntu Noble (24.04) live distro with a built-in JARVIS AI Agent and a full SIEM stack.**
 > Built from scratch via debootstrap, boots directly from ISO, supports persistent storage via a `writable` partition.
 
-```
-  ███████╗███╗   ██╗ █████╗  ██████╗██╗  ██╗ ██████╗ ███████╗
-  ██╔════╝████╗  ██║██╔══██╗██╔════╝██║ ██╔╝██╔═══██╗██╔════╝
-  ███████╗██╔██╗ ██║███████║██║     █████╔╝ ██║   ██║███████╗
-  ╚════██║██║╚██╗██║██╔══██║██║     ██╔═██╗ ██║   ██║╚════██║
-  ███████║██║ ╚████║██║  ██║╚██████╗██║  ██╗╚██████╔╝███████║
-  ╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝
-  Build System  —  Production Grade
-```
-
 ---
 
 ## Features
